@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "Medical Images",
+        "description": "X-ray dataset for pneumonia detection",
+        "type": "Image",
+        "rows": 25000,
+        "features": 1024,
+        "status": "Ready for Training"
+    },
+    {
+        "id": 2,
+        "name": "Phishing URLs",
+        "description": "URL dataset for phishing detection",
+        "type": "Text",
+        "rows": 65000,
+        "features": 25,
+        "status": "Trained"
+    },
+    {
+        "id": 3,
+        "name": "Formula 1 Telemetry",
+        "description": "Race telemetry data from 2025 season",
+        "type": "Tabular",
+        "rows": 18000,
+        "features": 1000,
+        "status": "Exploring"
+    },
+    {
+        "id": 4,
+        "name": "Voice Commands Dataset",
+        "description": "Audio recordings for speech recognition training",
+        "type": "Audio",
+        "rows": 65000,
+        "features": 128,
+        "status": "Not Explored"
+    }
+]
